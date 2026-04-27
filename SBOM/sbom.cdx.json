@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/HTTP-Daemon"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-HTTP-Daemon",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTTP-Daemon"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bc881367a1f57d2004ca93dd9ae5e5bdfdaa57d9dc8534682fd1137f4eaae8bf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "802daa76a34231ece039f1fa192c3c5c6bfe2b6b499ca4891f1e8f4bf29850f9"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTTP-Daemon@6.16-1",
+      "type": "library",
+      "version": "6.16-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b38d092725e6fa4e0c4dc2a47e157070491bafa0dbe16c78a358e806aa7e173d"
+        }
+      ],
+      "name": "HTTP-Daemon-6.16.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/HTTP-Daemon-6.16.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "HTTP-Daemon-6.16.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d130e206ffde8df67daa1743dfd99c756a640dcd5913d1e07a9f730a9ce55402"
+        }
+      ],
+      "name": "HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-HTTP-Daemon/raw/rawhide/f/HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/HTTP-Daemon"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-HTTP-Daemon",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTTP-Daemon"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bc881367a1f57d2004ca93dd9ae5e5bdfdaa57d9dc8534682fd1137f4eaae8bf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "802daa76a34231ece039f1fa192c3c5c6bfe2b6b499ca4891f1e8f4bf29850f9"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTTP-Daemon@6.16-1",
+      "type": "library",
+      "version": "6.16-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

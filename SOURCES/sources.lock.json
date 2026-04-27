@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "HTTP-Daemon-6.16.tar.gz",
+      "gost12": "b8787ca760ca7f2d5cf4f214d2e2b464392bb2e180b090d46da7a5992296916b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "HTTP-Daemon-6.16.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/HTTP-Daemon-6.16.tar.gz",
+      "sha256": "b38d092725e6fa4e0c4dc2a47e157070491bafa0dbe16c78a358e806aa7e173d",
+      "size": 45830,
+      "token": "https://cpan.metacpan.org/authors/id/O/OA/OALDERS/HTTP-Daemon-6.16.tar.gz",
+      "wanted": "HTTP-Daemon-6.16.tar.gz"
+    },
+    {
+      "dst_name": "HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch",
+      "gost12": "cf74b262ca145ecabddd87ebff7898de2c30229f072f8cb252144ece0ede1570",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-HTTP-Daemon/raw/rawhide/f/HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch",
+      "sha256": "d130e206ffde8df67daa1743dfd99c756a640dcd5913d1e07a9f730a9ce55402",
+      "size": 2970,
+      "token": "https://src.fedoraproject.org/rpms/perl-HTTP-Daemon/raw/rawhide/f/HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch",
+      "wanted": "HTTP-Daemon-6.04-EU-MM-is-not-deprecated.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-HTTP-Daemon",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "6.16-1",
+    "name": "perl-HTTP-Daemon",
+    "release": "1",
+    "version": "6.16"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-HTTP-Daemon.spec",
+    "gost12": "4ea3b3b854c618075d5fb7db8b1a38fce261edc87898a57bc8bcbf52fd2a20ed",
+    "preprocessed_sha256": "81245eb79ed9e3a063ec1646ab982f37e37776826bb0401a89b0c403cae39078",
+    "sha256": "bc881367a1f57d2004ca93dd9ae5e5bdfdaa57d9dc8534682fd1137f4eaae8bf"
+  }
+}
